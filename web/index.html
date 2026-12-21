@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>PWA OS Browser Engine</title>
+</head>
+<body>
+    <canvas id="canvas" width="800" height="600"></canvas>
+    <script type="module">
+        import init, { parse_simple_html } from "../pkg/pwa_browser_engine.js";
+        await init();
+
+        const canvas = document.getElementById("canvas");
+        const ctx = canvas.getContext("2d");
+
+        const node = parse_simple_html("<p>こんにちは！自作ブラウザエンジン！</p>");
+        ctx.font = "24px sans-serif";
+        ctx.fillText(node.get_text(), 50, 50);
+    </script>
+</body>
+</html>
