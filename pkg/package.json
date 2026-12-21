@@ -1,0 +1,15 @@
+{
+  "name": "pwa_browser_engine",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "pwa_browser_engine_bg.wasm",
+    "pwa_browser_engine.js",
+    "pwa_browser_engine.d.ts"
+  ],
+  "main": "pwa_browser_engine.js",
+  "types": "pwa_browser_engine.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
